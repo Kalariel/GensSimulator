@@ -1,0 +1,1 @@
+Mettre à jour le CLAUDE.md si nécessaire
